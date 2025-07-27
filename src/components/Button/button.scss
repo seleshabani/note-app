@@ -1,0 +1,53 @@
+// @import "../../styles/typography";
+
+.btn {
+    @extend .text-preset-4;
+    padding: 16px 12px;
+    cursor: pointer;
+    border-radius: $radius-8;
+    outline: none;
+    border: none;
+
+    &.primary {
+        background-color: $blue-500;
+        color: $neutral-0;
+        &:hover {
+            background-color: $blue-700;
+        }
+        &:active {
+            background-color: $blue-700;
+            text-shadow: 2px 2px 2px black;
+        }
+    }
+
+    &.secondary {
+        background-color: $neutral-50;
+        color: $neutral-950;
+        &:hover {
+            background-color: $neutral-100;
+        }
+    }
+
+    &.sm {
+        padding: 8px 6px;
+        width: 130px;
+    }
+
+    &.md {
+        padding: 12px 8px;
+        width: 135px;
+    }
+
+    &.lg {
+        padding: 16px 12px;
+        width: 141px;
+    }
+
+    &.disabled {
+        cursor: not-allowed;
+        opacity: 0.5;
+    }
+}
+
+
+    
