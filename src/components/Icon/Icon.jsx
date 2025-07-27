@@ -4,7 +4,7 @@ import './icon.scss';
 
 const availableIcons = import.meta.glob('../../assets/images/*.svg', { query: '?react' });
 
-export default function Icon({ name, size = 24, color = 'currentColor' }) {
+export default function Icon({ name, size = 24, color = 'currentColor', className }) {
   const [SvgIcon, setSvgIcon] = useState(null);
 
   useEffect(() => {
@@ -15,7 +15,13 @@ export default function Icon({ name, size = 24, color = 'currentColor' }) {
   }, [name]);
 
   if (!SvgIcon) return null;
-  return <SvgIcon width={size} height={size} fill={color} className="icon" />;
+  return <SvgIcon 
+    width={size}
+    height={size}
+    className={`icon ${className}`}
+    fill={color}
+    stroke={color}
+  />;  
 }
 
 Icon.propTypes = {

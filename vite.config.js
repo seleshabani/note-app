@@ -13,7 +13,23 @@ const dirname = typeof __dirname !== 'undefined'
 export default defineConfig({
   plugins: [
     react(),
-    svgr()
+    svgr({
+      svgrOptions: {
+        replaceAttrValues: {
+            '#000': 'currentColor',
+            '#000000': 'currentColor',
+            'black': 'currentColor',
+            '#fff': 'currentColor',
+            '#ffffff': 'currentColor',
+            'white': 'currentColor',
+            '#0E121B': '#fff',
+          },
+          icon: true, // Supprime width/height si nécessaire
+          expandProps: 'start',
+          ref: true,
+          titleProp: true,
+      },
+    })
   ],
 
   resolve: {

@@ -1,0 +1,21 @@
+.toast {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    // border: solid 1px $neutral-500;
+    box-shadow: 0px 0px 2px 0px $neutral-500;
+    border-radius: $radius-4;
+    padding: 8px;
+    .icon-toast {
+        //background-color: $neutral-0
+         color: $green-500;
+    }
+
+    button {
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+}
