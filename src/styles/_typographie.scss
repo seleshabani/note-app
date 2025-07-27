@@ -10,7 +10,7 @@
 // ==============================
 $font-code: 'Source Code Pro', monospace;
 $font-serif: 'Noto Serif', serif;
-$font-sans: 'Inter', sans-serif;
+$font-inter: 'Inter', sans-serif;
 
 // ==============================
 // Mixins
@@ -32,8 +32,8 @@ $font-sans: 'Inter', sans-serif;
   letter-spacing: $spacing;
 }
 
-@mixin sans-preset($size, $weight, $spacing) {
-  font-family: $font-sans;
+@mixin inter-preset($size, $weight, $spacing) {
+  font-family: $font-inter;
   font-size: $size;
   line-height: 120%;
   font-weight: $weight;
@@ -101,25 +101,25 @@ $font-sans: 'Inter', sans-serif;
 // ==============================
 
 .text-preset-1 {
-  @include sans-preset(24px, 700, -0.5px); // Bold
+  @include inter-preset(24px, 700, -0.5px); // Bold
 }
 
 .text-preset-2 {
-  @include sans-preset(20px, 700, -0.5px); // Bold
+  @include inter-preset(20px, 700, -0.5px); // Bold
 }
 
 .text-preset-3 {
-  @include sans-preset(16px, 600, -0.3px); // Semi Bold
+  @include inter-preset(16px, 600, -0.3px); // Semi Bold
 }
 
 .text-preset-4 {
-  @include sans-preset(14px, 500, -0.2px); // Medium
+  @include inter-preset(14px, 500, -0.2px); // Medium
 }
 
 .text-preset-5 {
-  @include sans-preset(14px, 400, -0.2px); // Regular
+  @include inter-preset(14px, 400, -0.2px); // Regular
 }
 
 .text-preset-6 {
-  @include sans-preset(12px, 400, -0.2px); // Regular
+  @include inter-preset(12px, 400, -0.2px); // Regular
 }

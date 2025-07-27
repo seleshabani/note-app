@@ -1,0 +1,87 @@
+.input-main-container {
+   display: flex;
+   flex-direction: column;
+   gap: 6px;
+
+   label{
+    color: $neutral-950;
+   }
+   .input-scd-container{
+       display:flex;
+       align-items: center;
+       justify-content: center;
+       flex-direction: row;
+       width: 90%;
+       gap: 8px;
+       border-radius: $radius-4;
+       padding: 8px;
+       box-shadow: 0px 0px 2px 0px $neutral-500;
+       input {
+           width: 100%;
+           outline: none;
+           border: none;
+           color: $neutral-500;
+       }
+   }
+
+   .hint-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        .hint {
+            color: $neutral-600;
+        }
+    }
+
+    &.default {
+        .input-scd-container {
+            background-color: $neutral-0;
+            cursor: text;
+            box-shadow: 0px 0px 2px 0px $neutral-500;
+            input {
+                background-color: $neutral-0;
+                color: $neutral-950;
+            }
+        }
+    }
+
+    &.error {
+        .input-scd-container {
+            box-shadow: 0px 0px 2px 0px $red-500;
+        }
+    
+        .hint {
+            color: $red-500!important;
+        }
+    }
+
+    &.disabled {
+        .input-scd-container {
+            cursor: not-allowed;
+            box-shadow: 0px 0px 2px 0px $neutral-500;
+            background-color: $neutral-50;
+            input {
+                background-color: $neutral-50;
+                color: $neutral-950;
+                cursor: not-allowed;
+            }
+        }
+    }
+
+    &:hover {
+        .input-scd-container {
+            background-color: $neutral-50;
+            cursor: pointer;
+            box-shadow: 0px 0px 2px 0px $neutral-500;
+            input {
+                background-color: $neutral-50;
+                color: $neutral-950;
+            }
+        }
+    }
+
+    
+}
+
+

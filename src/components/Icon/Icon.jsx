@@ -18,7 +18,6 @@ export default function Icon({ name, size = 24, color = 'currentColor' }) {
   return <SvgIcon width={size} height={size} fill={color} className="icon" />;
 }
 
-
 Icon.propTypes = {
     name: PropTypes.string.isRequired, // ex: 'check'
     alt: PropTypes.string,

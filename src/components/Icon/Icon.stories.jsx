@@ -9,8 +9,8 @@ export default meta;
 
 export const Default = {
     args: {
-        name: 'check',
-        alt: 'check',
+        name: 'icon-arrow-left',
+        alt: 'icon-arrow-left',
         size: 24,
     },
 };
