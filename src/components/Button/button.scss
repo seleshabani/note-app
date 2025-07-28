@@ -7,6 +7,7 @@
     border-radius: $radius-8;
     outline: none;
     border: none;
+    height: 40px;
 
     &.primary {
         background-color: $blue-500;
@@ -25,6 +26,17 @@
         color: $neutral-950;
         &:hover {
             background-color: $neutral-100;
+        }
+    }
+    &.danger {
+        background-color: $red-500;
+        color: $neutral-0;
+        &:hover {
+            background-color: $red-700;
+        }
+        &:active {
+            background-color: $red-500;
+            text-shadow: 2px 2px 2px black;
         }
     }
 

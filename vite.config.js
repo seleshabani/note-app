@@ -22,12 +22,21 @@ export default defineConfig({
             '#fff': 'currentColor',
             '#ffffff': 'currentColor',
             'white': 'currentColor',
-            '#0E121B': '#fff',
           },
           icon: true, // Supprime width/height si nécessaire
           expandProps: 'start',
           ref: true,
           titleProp: true,
+          svgoConfig: {
+            plugins: [
+              {
+                name: 'removeAttrs',
+                params: {
+                  attrs: ['fill', 'stroke'], // 🔥 supprime tous les fill/stroke inline
+                },
+              },
+            ],
+          },
       },
     })
   ],

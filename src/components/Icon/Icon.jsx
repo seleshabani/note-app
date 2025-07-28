@@ -21,6 +21,7 @@ export default function Icon({ name, size = 24, color = 'currentColor', classNam
     className={`icon ${className}`}
     fill={color}
     stroke={color}
+    //color={color}
   />;  
 }
 

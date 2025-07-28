@@ -1,0 +1,34 @@
+.modal {
+    width: 440px;
+    height: max-content;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding-bottom: 17px;
+    padding-right: 20px;
+    padding-left: 20px;
+    .modal-body {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        align-content: left;
+        gap: 8px;
+        padding-bottom: 20px;
+        .modal-icon {
+            width: 40px;   
+        }
+        .modal-content {
+            width: 90%;
+        }
+    }
+
+    .modal-actions {
+        padding-top: 17px;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        gap: 16px;
+    }      
+}

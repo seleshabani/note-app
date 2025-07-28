@@ -1,13 +1,15 @@
 import PropTypes from "prop-types";
 
-export default function Text({value, variant}) {
+export default function Text({variant, children}) {
     return (
-        <p className={`text ${variant}`}>{value}</p>
+        <p className={`text ${variant}`}>
+            {children}
+        </p>
     )
 }
 
 Text.propTypes = {
-    value: PropTypes.string.isRequired,
+    children: PropTypes.node.isRequired,
     variant: PropTypes.string.isRequired,
 }
     

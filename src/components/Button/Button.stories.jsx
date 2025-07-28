@@ -2,6 +2,22 @@ import Button from './Button';
 
 const meta = {
   component: Button,
+  argTypes: {
+    variant: {
+      control: 'select',
+      options: ['default', 'primary', 'secondary', 'danger'],
+    },
+    size: {
+      control: 'select',
+      options: ['sm', 'md', 'lg'],
+    },
+    onClick: {
+      action: 'clicked',
+    },
+    children: {
+      control: 'text',
+    },
+  },
 };
 
 export default meta;
@@ -9,9 +25,8 @@ export default meta;
 
 export const Default = {
   args: {
-    label: "label",
     variant: "default",
-    size: "size",
+    size: "md",
     onClick: () => {
       console.log("clicked");
     }
@@ -20,9 +35,8 @@ export const Default = {
 
 export const Primary = {
   args: {
-    label: "label",
     variant: "primary",
-    size: "size",
+    size: "md",
     onClick: () => {
       console.log("clicked");
     }
@@ -31,9 +45,8 @@ export const Primary = {
 
 export const Secondary = {
   args: {
-    label: "label",
     variant: "secondary",
-    size: "size",
+    size: "md",
     onClick: () => {
       console.log("clicked");
     }
