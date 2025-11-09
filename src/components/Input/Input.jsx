@@ -17,26 +17,26 @@ export default function Input({ label, name, value, onChange, hint, placeholder,
 
     return (
         <div className={`input-main-container ${variant}`}>
-            <label className="serif-preset-4" htmlFor={name}>{label}</label>
+            {label && <label className="serif-preset-4" htmlFor={name}>{label}</label>}
             <div className="input-scd-container">
                 <input type="text" id={name} placeholder={placeholder}
                 name={name} value={value} onChange={onChange}
                 autoComplete="off" disabled={isDisabled} />
             </div>
-            <div className="hint-container">
+           {hint && <div className="hint-container">
                 <Icon name="icon-info-circle" size={16} color="{$neutral-600}" className="icon"  />
                 <span className="hint text-preset-6">{hint}</span>
-            </div>
+            </div>}
         </div>
     )
 }
 
 Input.propTypes = {
-    label: PropTypes.string.isRequired,
+    label: PropTypes.string,
     name: PropTypes.string.isRequired,
     value: PropTypes.string.isRequired,
     onChange: PropTypes.func.isRequired,
-    hint: PropTypes.string.isRequired,
+    hint: PropTypes.string,
     placeholder: PropTypes.string.isRequired,
     variant: PropTypes.oneOf(['default', 'filled', 'disabled', 'error']).isRequired,
 
