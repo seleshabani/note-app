@@ -1,11 +1,8 @@
-import React, { useState } from "react";
 import "./pageheader.scss";
+import React, { useState } from "react";
 import Input from "../Input/Input";
 import Icon from "../Icon/Icon";
 import Logo from "../Logo/Logo";
-
-
-
 
 
 export default function PageHeader() {

@@ -1,8 +1,10 @@
 import SettingMenu from "./SettingMenu";
 
-const meta = {
+export default {
+    title: 'Components/SettingMenu',
     component: SettingMenu,
 };
 
-
-export default meta;
+export const Default = {
+    render: () => <SettingMenu />,
+};

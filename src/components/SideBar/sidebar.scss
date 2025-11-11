@@ -1,3 +1,54 @@
 .sidebar {
-    
+    width: 290px;
+    height: 100vh;
+    background-color: $neutral-950;
+    padding-left: 32px;
+    padding-right: 16px;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .cta {
+        width: 100%;
+        margin-bottom: $space-150;
+        button {
+            width: 100%;
+            background-color: $blue-500;
+        }
+    }
+    .note-navigation {
+        height: 110px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px;
+        cursor: pointer;
+        border-radius: $radius-8;
+        h2 {
+         @extend .text-preset-3;   
+        }
+        .tags {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            span {
+                background-color: $neutral-700;
+                @extend .text-preset-4;
+                padding-top: 2px;
+                padding-bottom: 2px;
+                padding-left: 8px;
+                padding-right: 8px;
+                border-radius: $radius-4;
+            }
+        }
+        p {
+            @extend .text-preset-4;
+        }
+        &:hover {
+            background-color: $neutral-800;
+        }
+    }
 }

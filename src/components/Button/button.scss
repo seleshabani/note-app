@@ -8,6 +8,9 @@
     outline: none;
     border: none;
     height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
     &.primary {
         background-color: $blue-500;
@@ -52,7 +55,7 @@
 
     &.lg {
         padding: 16px 12px;
-        width: 141px;
+        width: max-content;
     }
 
     &.disabled {

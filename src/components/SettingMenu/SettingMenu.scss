@@ -1,0 +1,29 @@
+.setting-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 100vh;
+    padding-top: 20px;
+    padding-left: 32px;
+    padding-right: 16px;
+    border-right: 1px solid $neutral-200;
+    &-item {
+        display: flex;
+        gap: 16px;
+        padding: 8px;
+        border-radius: 8px;
+        cursor: pointer;
+        p {
+            margin: 0;
+            color: $neutral-700;
+        }
+        
+        &:hover {
+            background-color: $neutral-100;
+        }
+        &:last-child {
+            border-top: 1px solid $neutral-200;
+            border-radius: 0px;
+        }
+    }
+}
