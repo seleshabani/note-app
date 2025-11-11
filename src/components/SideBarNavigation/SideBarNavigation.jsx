@@ -1,13 +1,16 @@
 import "./SideBarNavigation.scss"
 // import { Link } from "react-router-dom";
 import Logo from "../Logo/Logo";
+import Home from "@/assets/images/Home.svg?react"
+import Archive from "@/assets/images/Archive-line.svg?react"
+import Tag from "@/assets/images/Tag.svg?react"
 
 export default function SideBarNavigation(){
     
-    const NavigationItem = ({icon, text}) => {
+    const NavigationItem = ({Icon, text}) => {
         return (
-            <div>
-                <img src={icon} alt="" />
+            <div className="navigationitem">
+                <Icon/>
                 <p>{text}</p>
                 {/* <Link to={}>{text}</Link> */}
             </div>
@@ -16,7 +19,8 @@ export default function SideBarNavigation(){
 
     const NavigationTag = ({text}) => {
         return (
-            <div>
+            <div className="navigationtag">
+                <Tag/>
                 <p>{text}</p>
             </div>
         );
@@ -28,13 +32,16 @@ export default function SideBarNavigation(){
                 <Logo/>
             </div>
             <div className="navigations">
-                <NavigationItem icon={""} text="All notes"/>
-                <NavigationItem icon={""} text="Archived notes"/>
+                <NavigationItem Icon={Home} text="All notes"/>
+                <NavigationItem Icon={Archive} text="Archived notes"/>
             </div>
             <div className="tags">
-                <NavigationTag text="Cooking"/>
-                <NavigationTag text="Dev"/>
-                <NavigationTag text="Fitness"/>
+                <p className="tag-title">Tags</p>
+                <div className="tag-items">
+                    <NavigationTag text="Cooking"/>
+                    <NavigationTag text="Dev"/>
+                    <NavigationTag text="Fitness"/>
+                </div>
             </div>
         </div>
     );
