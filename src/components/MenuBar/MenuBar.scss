@@ -1,0 +1,83 @@
+.menu-bar{
+    display: flex;
+    width: 100%;
+
+    .tab{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-around;
+        background-color: $neutral-950;
+        
+        .tab-item{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            padding-left: 30px;
+            padding-right: 30px;
+            padding-top: 6px;
+            position: relative;
+            
+            svg{
+                stroke: white;
+                fill: white;
+            }
+            
+            &:hover {
+                opacity: 0.7;
+            }
+            
+            // Barre verticale après chaque item
+            &::after {
+                content: '';
+                position: absolute;
+                right: 0;
+                top: 50%;
+                transform: translateY(-50%);
+                width: 1px;
+                height: 60%;
+                background-color: $neutral-700;
+            }
+            
+            // Supprimer la barre du dernier élément
+            &:last-child::after {
+                display: none;
+            }
+        }
+    }
+
+    .mobile-tab{
+        display: flex;
+        width: 100%;
+        justify-content: space-around;
+        background-color: $neutral-950;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        padding-left: 32px;
+        padding-right: 32px;
+        
+        .mobile-tab-item{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            padding: 6px 22px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            
+            svg{
+                stroke: white;
+                fill: white;
+            }
+            
+            &:hover {
+                background-color: $neutral-400;
+                svg{
+                    stroke: $blue-500;
+                    fill: $blue-500;
+                }
+            }
+        }
+    }
+}
